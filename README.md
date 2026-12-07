@@ -1,4 +1,4 @@
-# Tugas Shell Script
+TUGAS 8
 
 Repository ini berisi penyelesaian dua tugas:
 
